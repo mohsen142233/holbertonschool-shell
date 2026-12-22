@@ -17,3 +17,4 @@
 14-copy_html: Copies new or updated HTML files to the parent directory.
 15-lets_move: Moves all files beginning with an uppercase letter to /tmp/u.
 16-clean_emacs: Deletes all files ending with the tilde character.
+17-tree: Creates the welcome/to/school directory structure.
