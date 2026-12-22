@@ -6,3 +6,4 @@
 3-listfiles: Lists the contents of the current directory in long format.
 4-listmorefiles: Lists all current directory contents, including hidden files, in long format.
 5-listfilesdigitonly: Lists all files in long format with numeric user and group IDs, including hidden files.
+6-firstdirectory: Creates a directory named my_first_directory inside /tmp.
