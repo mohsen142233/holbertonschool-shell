@@ -9,3 +9,4 @@
 6-multiple_permissions: Adds execute permission to the owner and group, and read permission to others.
 7-everybody: Adds execute permission for everyone to the file hello.
 8-James_Bond: Sets all permissions for others and no permissions for the owner and group.
+9-John_Doe: Sets the permissions of the file hello to 753.
