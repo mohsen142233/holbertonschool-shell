@@ -13,3 +13,4 @@
 10-love_exponent_breath: Displays BREATH raised to the power of LOVE.
 11-binary_to_decimal: Converts the value of BINARY from base 2 to base 10.
 12-combinations: Prints all two-letter lowercase combinations except oo.
+13-print_float: Prints the value of NUM with two decimal places.
