@@ -13,3 +13,4 @@
 10-no_more_js: Deletes all regular .js files in the current directory and its subdirectories.
 11-directories: Counts all directories and subdirectories, including hidden directories, excluding the current directory.
 12-newest_files: Displays the 10 newest files in the current directory.
+13-unique: Displays sorted words that appear exactly once.
