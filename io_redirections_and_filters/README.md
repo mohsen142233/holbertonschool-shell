@@ -3,3 +3,4 @@
 0-hello_world: Prints Hello, World followed by a new line.
 1-confused_smiley: Displays a confused smiley.
 2-hellofile: Displays the contents of the /etc/passwd file.
+3-twofiles: Displays the contents of /etc/passwd and /etc/hosts.
