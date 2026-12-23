@@ -14,3 +14,4 @@
 11-binary_to_decimal: Converts the value of BINARY from base 2 to base 10.
 12-combinations: Prints all two-letter lowercase combinations except oo.
 13-print_float: Prints the value of NUM with two decimal places.
+14-decimal_to_hexadecimal: Converts DECIMAL from base 10 to base 16.
